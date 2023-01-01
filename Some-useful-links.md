@@ -1,1 +1,10 @@
-![image](https://user-images.githubusercontent.com/23101499/210181856-bf5f2e70-e8ec-49b0-ab55-9181fe8ee2e3.png)
+* Windows App SDK download: https://learn.microsoft.com/en-us/windows/apps/windows-appsdk/downloads
+
+* Windows Template Studio: https://marketplace.visualstudio.com/items?itemName=TemplateStudio.TemplateStudioForWinUICs
+
+* WinUI 3 Gallery: https://apps.microsoft.com/store/detail/winui-3-gallery/9P3JFPWWDZRC
+* WinUI 2 Gallery https://apps.microsoft.com/store/detail/winui-2-gallery/9MSVH128X2ZT (also useful, because some Microsoft docs can directly open an example in WinUI 2 Gallery)
+
+* Windows Community Toolkit sample app: https://apps.microsoft.com/store/detail/windowscommunity-toolkit-sample-app/9NBLGGH4TLCQ
+
+
